@@ -1,0 +1,6 @@
+@DailyFocus.API_HostAddress = http://localhost:5142
+
+GET {{DailyFocus.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
